@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- No backend: all data lives in browser localStorage through `src/components/tracker-store.tsx`. Why: the exercise asks for a demo with no sign-in or database.
+- Client status (Blocked, Overdue) and every count are derived in `src/lib/onboarding.ts`, never stored or recomputed in a page. Why: Overview, Clients and Blockers must always agree.
+- Filters and search live in the URL search params of each route. Why: Overview cards deep-link into filtered lists.
+- Seed data in `src/lib/seed.ts` stays visibly fictional. Why: the app must never hold real client data.
