@@ -64,13 +64,17 @@ const CHECKLIST: Array<{ task: string; done: boolean; note: string }> = [
     done: false,
     note: "Not done yet. Depends on the testing above.",
   },
-  { task: "Publish", done: false, note: "Not done yet. The app has not been published." },
+  {
+    task: "Publish",
+    done: true,
+    note: "Published publicly at https://onboard-orbit-tracker.lovable.app.",
+  },
   { task: "Capture screenshots", done: false, note: "Not done yet." },
   { task: "Record a 2-minute demo", done: false, note: "Not done yet." },
   {
     task: "Write README",
     done: true,
-    note: "First version written. Its testing, GitHub, publish and demo sections are marked pending.",
+    note: "First version written. Its testing, GitHub, screenshots and demo sections are marked pending.",
   },
 ];
 

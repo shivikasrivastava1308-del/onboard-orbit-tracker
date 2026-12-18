@@ -19,7 +19,7 @@ who owns the next action.
 | Connect and save to a public GitHub repository | **Pending — not done yet** |
 | Test with 3–5 people and record feedback | **Pending — no testing has taken place** |
 | Fix at least two issues found in testing | **Pending — depends on testing** |
-| Publish the app | **Pending — not published** |
+| Publish the app | **Done — [production app](https://onboard-orbit-tracker.lovable.app)** |
 | Capture screenshots | **Pending** |
 | Record a 2-minute demo | **Pending** |
 
@@ -104,19 +104,15 @@ A real team version would need a shared database and sign-in before any real cli
 2. Copy the value of `client-onboarding-tracker:v1` into a text file.
 3. To restore, paste it back under the same key and reload.
 
-## Deployment (pending)
+## Deployment
 
-Not done yet. When ready:
+The app is published and publicly available at
+[https://onboard-orbit-tracker.lovable.app](https://onboard-orbit-tracker.lovable.app).
 
-1. Connect the project to GitHub from Lovable and confirm the repository is public.
-2. Publish from Lovable and open the published address in a fresh browser window.
-3. Confirm the demo notice is visible and the sample data loads.
-4. Record the repository and published addresses here.
-
-- Repository: _pending_
-- Published app: _pending_
-- Screenshots: _pending_
-- 2-minute demo recording: _pending_
+- Published app: **Done**
+- GitHub sync and public repository: **Pending — not done**
+- Screenshots: **Pending**
+- 2-minute demo recording: **Pending**
 
 ## Testing with 3–5 people (pending)
 
