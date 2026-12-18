@@ -51,8 +51,8 @@ const CHECKLIST: Array<{ task: string; done: boolean; note: string }> = [
   { task: "Add summary", done: true, note: "Overview with counts by stage and overdue lists." },
   {
     task: "Connect and save to GitHub",
-    done: false,
-    note: "Not done yet. No public repository exists so far.",
+    done: true,
+    note: "Connected to the public repository: github.com/shivikasrivastava1308-del/onboard-orbit-tracker.",
   },
   {
     task: "Test with 3–5 people and record feedback",
@@ -74,7 +74,7 @@ const CHECKLIST: Array<{ task: string; done: boolean; note: string }> = [
   {
     task: "Write README",
     done: true,
-    note: "First version written. Its testing, GitHub, screenshots and demo sections are marked pending.",
+    note: "README updated with the live app and public GitHub repository links; user testing, screenshots and demo remain pending.",
   },
 ];
 
